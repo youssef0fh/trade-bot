@@ -12,10 +12,21 @@
     "open_trade": null
   },
   "ETH/USDT|1h": {
-    "last_alert_bar_ts": 1793757600,
-    "last_closed_bar_ts": 1796691600,
-    "last_direction": 0,
-    "open_trade": null
+    "last_alert_bar_ts": 1796731200,
+    "last_closed_bar_ts": 1796731200,
+    "last_direction": 1,
+    "open_trade": {
+      "dir": "long",
+      "entry": 1457.59,
+      "entry_bar_ts": 1796731200,
+      "sl": 1418.6119222856967,
+      "tp1": 1496.5680777143032,
+      "tp1_hit": false,
+      "tp2": 1535.5461554286064,
+      "tp2_hit": false,
+      "tp3": 1574.5242331429097,
+      "tp3_hit": false
+    }
   },
   "SOL/USDT|4h": {
     "last_alert_bar_ts": 0,
