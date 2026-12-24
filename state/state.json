@@ -13,7 +13,7 @@
   },
   "ETH/USDT|1h": {
     "last_alert_bar_ts": 1797969600,
-    "last_closed_bar_ts": 1798092000,
+    "last_closed_bar_ts": 1798120800,
     "last_direction": 1,
     "open_trade": {
       "dir": "long",
@@ -23,7 +23,7 @@
       "tp1": 1542.60381417336,
       "tp1_hit": true,
       "tp2": 1568.0776283467198,
-      "tp2_hit": false,
+      "tp2_hit": true,
       "tp3": 1593.5514425200797,
       "tp3_hit": false
     }
